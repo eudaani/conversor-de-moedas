@@ -224,12 +224,3 @@ public class CurrencyConverterApp {
         }
     }
 }
-
-
-
-
-
-
-
-
-
